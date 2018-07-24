@@ -9,7 +9,8 @@ A user opens the app, they click through the title screen and get put into the g
 ​
 # Technical
 ## Models
-I will use a dictionary API and use that to track the words the user can enter. 
+Classes of the view controllers:
+Methods - Randomizing the Letters, Checking if they are real words, possibly a high score function, all of the buttion action functions.
 ​
 ## Views
 The views I will create are the title screen, the game screen, and the ending screen.
@@ -22,16 +23,16 @@ Just the Dictionary API, and possibly core data/ firebase if I want to keep high
 ​
 # Weekly Milestone
 ## Week 4 - Usable Build
-Create design documents and plan out the details. Paper prototypes.
-Integrate the API into the code
-Build a working prototype, and base code
+1) Create design documents and plan out the details. Paper prototypes.
+2) Integrate the API into the code
+3) Build a working prototype, and base code
+4) Create the basic UI and 
 ​
 ## Week 5 - Finish Features
-Complete the features
-Make sure the UI looks neat and good
-Have a functioning program
+1) Complete the features
+2) Make sure the UI looks neat and good
+3) Have a functioning program
 ​
 ## Week 6 - Polish
-[List of tasks needed to polish and ship to the app store]
-Polish up UI, and fix and problems with the code
-Prepare for the app store.
+1) Polish up UI, and fix and problems with the code
+2) Prepare for the app store.
